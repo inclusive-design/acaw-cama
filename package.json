@@ -29,7 +29,7 @@
   "dependencies": {
     "@11ty/eleventy": "2.0.1",
     "@11ty/eleventy-navigation": "1.0.5",
-    "@11ty/eleventy-plugin-rss": "1.2.0",
+    "@11ty/eleventy-plugin-rss": "4.0.1",
     "@11ty/eleventy-plugin-syntaxhighlight": "5.0.2",
     "@zachleat/filter-container": "github:inclusive-design/filter-container#feat/paginated-results",
     "eleventy-plugin-fluid": "2.7.3",
